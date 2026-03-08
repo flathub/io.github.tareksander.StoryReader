@@ -1,18 +1,18 @@
 id: io.github.tareksander.StoryReader
 runtime: org.freedesktop.Platform
-runtime-version: "23.08"
+runtime-version: "25.08"
 command: story_reader
 sdk: org.freedesktop.Sdk
 finish-args:
-- "--share=network"
-- "--socket=pulseaudio"
-- "--socket=fallback-x11"
-- "--socket=wayland"
-- "--share=ipc"
-- "--device=dri"
+- --share=network
+- --socket=pulseaudio
+- --socket=fallback-x11
+- --socket=wayland
+- --share=ipc
+- --device=dri
 
 modules:
-  - name: "story_reader"
+  - name: story_reader
     buildsystem: simple
     build-commands:
       - install -Dm755 story_reader /app/bin/story_reader
@@ -27,4 +27,6 @@ modules:
         sha256: c3efa83f7812cbd6a05618f7bf578fdb0c4d5ee4c3b3bc578f006c5dcb298896
         dest-filename: app.tar.gz
         strip-components: 0
+      - type: patch
+        path: fix-appdata.patch
 
