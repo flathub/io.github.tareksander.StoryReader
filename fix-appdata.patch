@@ -1,0 +1,36 @@
+From d5771171e4e73813ce9cb1b102cf3a6f91c5e8bc Mon Sep 17 00:00:00 2001
+From: Sabri Ünal <yakushabb@gmail.com>
+Date: Sun, 8 Mar 2026 23:06:07 +0300
+Subject: [PATCH] Fix appdata paper cuts
+
+---
+ io.github.tareksander.StoryReader.metainfo.xml | 6 +++---
+ 1 file changed, 3 insertions(+), 3 deletions(-)
+
+diff --git a/io.github.tareksander.StoryReader.metainfo.xml b/io.github.tareksander.StoryReader.metainfo.xml
+index 3d304ea..bfed2be 100644
+--- a/io.github.tareksander.StoryReader.metainfo.xml
++++ b/io.github.tareksander.StoryReader.metainfo.xml
+@@ -2,8 +2,8 @@
+ <!-- Copyright 2024 Tarek Sander -->
+ <component type="desktop-application">
+   <id>io.github.tareksander.StoryReader</id>
+-  <url type="homepage">https://github.com/tareksander/StoryReader/tree/main</url>
+-  <url type="vcs-browser">https://github.com/tareksander/StoryReader/tree/main</url>
++  <url type="homepage">https://github.com/tareksander/StoryReader</url>
++  <url type="vcs-browser">https://github.com/tareksander/StoryReader</url>
+   <url type="bugtracker">https://github.com/tareksander/StoryReader/issues</url>
+   
+   <name>StoryReader</name>
+@@ -31,7 +31,7 @@
+   <releases>
+     <release version="0.9.1" date="2024-8-20">
+       <description>
+-        Initial version.
++        <p>Initial version.</p>
+       </description>
+     </release>
+   </releases>
+--
+libgit2 1.7.2
+
